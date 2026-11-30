@@ -48,6 +48,34 @@
         .success { background-color: #d1fae5; color: #065f46; }
         .pending { background-color: #fef3c7; color: #92400e; }
         .danger { background-color: #fee2e2; color: #991b1b; }
+
+        @page {
+        size: A4 landscape;
+        margin: 10mm; /* Mengatur margin pinggir kertas agar area tabel lebih luas */
+    }
+    body {
+        font-family: Arial, sans-serif;
+        font-size: 11px;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: auto; /* Menyesuaikan lebar kolom secara otomatis */
+        margin-top: 10px;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 6px 8px;
+        word-wrap: break-word;
+    }
+    th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+    }
+    
     </style>
 </head>
 <body>
